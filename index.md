@@ -16,6 +16,7 @@ I received my Master's degree from the University of Leeds under the supervision
 ## News
 <div class="news-scroll" markdown="1" style="max-height:260px;overflow-y:auto;border:1px solid #ddd;padding:10px;border-radius:8px;background:#fafafa;">
 
+- **[Dec. 2026]** Start to serve as an Area Chair for ACM MM 2027.
 - **[Oct. 2026]** One paper is accepted by Medical Image Analysis as the first author.
 - **[Oct. 2026]** One paper is accepted by TCCML@NeurIPS 2026 as the first author.
 - **[Jun. 2026]** One paper is accepted by Medical Image Analysis.
